@@ -1,0 +1,44 @@
+[
+  {
+    "sampler": "DDIM",
+    "steps": 10,
+    "nfe": 10,
+    "fid": 63.0,
+    "wall_clock_s": 1.79
+  },
+  {
+    "sampler": "DDIM",
+    "steps": 20,
+    "nfe": 20,
+    "fid": 54.02,
+    "wall_clock_s": 3.2
+  },
+  {
+    "sampler": "DDIM",
+    "steps": 50,
+    "nfe": 50,
+    "fid": 47.81,
+    "wall_clock_s": 8.0
+  },
+  {
+    "sampler": "DDIM",
+    "steps": 100,
+    "nfe": 100,
+    "fid": 45.47,
+    "wall_clock_s": 16.0
+  },
+  {
+    "sampler": "DDIM",
+    "steps": 1000,
+    "nfe": 1000,
+    "fid": 42.86,
+    "wall_clock_s": 160.21
+  },
+  {
+    "sampler": "DDPM",
+    "steps": 1000,
+    "nfe": 1000,
+    "fid": 42.16,
+    "wall_clock_s": 160.03
+  }
+]

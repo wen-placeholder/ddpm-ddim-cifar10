@@ -1,0 +1,48 @@
+Evaluating on cuda
+Loaded checkpoint (epoch 50): checkpoints/ddpm_latest.pt
+Collecting 2000 real images...
+Real images: torch.Size([2000, 1, 28, 28])
+
+[DDIM steps=10] Generating 2000 samples...
+DDIM sampling (steps=10):   0%|          | 0/10 [00:00<?, ?it/s]DDIM sampling (steps=10):  10%|█         | 1/10 [00:00<00:02,  3.16it/s]                                                                          Generated in 1.6s, NFE=20000
+  Computing FID...
+Downloading: "https://download.pytorch.org/models/inception_v3_google-0cc3c7bd.pth" to /users/staff/dmi-dmi/xu0005/.cache/torch/hub/checkpoints/inception_v3_google-0cc3c7bd.pth
+  0%|          | 0.00/104M [00:00<?, ?B/s] 33%|███▎      | 34.2M/104M [00:00<00:00, 359MB/s] 70%|██████▉   | 72.4M/104M [00:00<00:00, 383MB/s]100%|██████████| 104M/104M [00:00<00:00, 392MB/s] 
+  FID = 25.77
+
+[DDIM steps=20] Generating 2000 samples...
+DDIM sampling (steps=20):   0%|          | 0/20 [00:00<?, ?it/s]                                                                  Generated in 2.5s, NFE=40000
+  Computing FID...
+  FID = 20.46
+
+[DDIM steps=50] Generating 2000 samples...
+DDIM sampling (steps=50):   0%|          | 0/50 [00:00<?, ?it/s]DDIM sampling (steps=50):  60%|██████    | 30/50 [00:00<00:00, 290.43it/s]                                                                            Generated in 6.2s, NFE=100000
+  Computing FID...
+  FID = 18.59
+
+[DDIM steps=100] Generating 2000 samples...
+DDIM sampling (steps=100):   0%|          | 0/100 [00:00<?, ?it/s]DDIM sampling (steps=100):  30%|███       | 30/100 [00:00<00:00, 290.42it/s]DDIM sampling (steps=100):  60%|██████    | 60/100 [00:00<00:00, 268.12it/s]DDIM sampling (steps=100):  87%|████████▋ | 87/100 [00:00<00:00, 262.01it/s]                                                                              Generated in 12.5s, NFE=200000
+  Computing FID...
+  FID = 17.86
+
+[DDIM steps=1000] Generating 2000 samples...
+DDIM sampling (steps=1000):   0%|          | 0/1000 [00:00<?, ?it/s]DDIM sampling (steps=1000):   3%|▎         | 30/1000 [00:00<00:03, 289.14it/s]DDIM sampling (steps=1000):   6%|▌         | 59/1000 [00:00<00:03, 267.60it/s]DDIM sampling (steps=1000):   9%|▊         | 86/1000 [00:00<00:03, 261.37it/s]DDIM sampling (steps=1000):  11%|█▏        | 113/1000 [00:00<00:03, 258.32it/s]DDIM sampling (steps=1000):  14%|█▍        | 139/1000 [00:00<00:03, 256.31it/s]DDIM sampling (steps=1000):  16%|█▋        | 165/1000 [00:00<00:03, 254.92it/s]DDIM sampling (steps=1000):  19%|█▉        | 191/1000 [00:00<00:03, 254.03it/s]DDIM sampling (steps=1000):  22%|██▏       | 217/1000 [00:00<00:03, 253.45it/s]DDIM sampling (steps=1000):  24%|██▍       | 243/1000 [00:00<00:02, 253.07it/s]DDIM sampling (steps=1000):  27%|██▋       | 269/1000 [00:01<00:02, 252.78it/s]DDIM sampling (steps=1000):  30%|██▉       | 295/1000 [00:01<00:02, 252.51it/s]DDIM sampling (steps=1000):  32%|███▏      | 321/1000 [00:01<00:02, 252.38it/s]DDIM sampling (steps=1000):  35%|███▍      | 347/1000 [00:01<00:02, 252.27it/s]DDIM sampling (steps=1000):  37%|███▋      | 373/1000 [00:01<00:02, 252.24it/s]DDIM sampling (steps=1000):  40%|███▉      | 399/1000 [00:01<00:02, 252.12it/s]DDIM sampling (steps=1000):  42%|████▎     | 425/1000 [00:01<00:02, 252.10it/s]DDIM sampling (steps=1000):  45%|████▌     | 451/1000 [00:01<00:02, 252.08it/s]DDIM sampling (steps=1000):  48%|████▊     | 477/1000 [00:01<00:02, 252.06it/s]DDIM sampling (steps=1000):  50%|█████     | 503/1000 [00:01<00:01, 251.99it/s]DDIM sampling (steps=1000):  53%|█████▎    | 529/1000 [00:02<00:01, 251.94it/s]DDIM sampling (steps=1000):  56%|█████▌    | 555/1000 [00:02<00:01, 251.90it/s]DDIM sampling (steps=1000):  58%|█████▊    | 581/1000 [00:02<00:01, 251.95it/s]DDIM sampling (steps=1000):  61%|██████    | 607/1000 [00:02<00:01, 251.97it/s]DDIM sampling (steps=1000):  63%|██████▎   | 633/1000 [00:02<00:01, 251.95it/s]DDIM sampling (steps=1000):  66%|██████▌   | 659/1000 [00:02<00:01, 251.93it/s]DDIM sampling (steps=1000):  68%|██████▊   | 685/1000 [00:02<00:01, 251.77it/s]DDIM sampling (steps=1000):  71%|███████   | 711/1000 [00:02<00:01, 251.72it/s]DDIM sampling (steps=1000):  74%|███████▎  | 737/1000 [00:02<00:01, 251.72it/s]DDIM sampling (steps=1000):  76%|███████▋  | 763/1000 [00:03<00:00, 251.75it/s]DDIM sampling (steps=1000):  79%|███████▉  | 789/1000 [00:03<00:00, 251.76it/s]DDIM sampling (steps=1000):  82%|████████▏ | 815/1000 [00:03<00:00, 251.71it/s]DDIM sampling (steps=1000):  84%|████████▍ | 841/1000 [00:03<00:00, 251.62it/s]DDIM sampling (steps=1000):  87%|████████▋ | 867/1000 [00:03<00:00, 251.72it/s]DDIM sampling (steps=1000):  89%|████████▉ | 893/1000 [00:03<00:00, 251.64it/s]DDIM sampling (steps=1000):  92%|█████████▏| 919/1000 [00:03<00:00, 251.70it/s]DDIM sampling (steps=1000):  94%|█████████▍| 945/1000 [00:03<00:00, 251.76it/s]DDIM sampling (steps=1000):  97%|█████████▋| 971/1000 [00:03<00:00, 251.78it/s]DDIM sampling (steps=1000): 100%|█████████▉| 997/1000 [00:03<00:00, 251.61it/s]                                                                                 Generated in 125.4s, NFE=2000000
+  Computing FID...
+  FID = 51.73
+
+[DDPM T=1000] Generating 2000 samples...
+DDPM sampling:   0%|          | 0/1000 [00:00<?, ?it/s]DDPM sampling:   3%|▎         | 29/1000 [00:00<00:03, 280.77it/s]DDPM sampling:   6%|▌         | 58/1000 [00:00<00:03, 263.34it/s]DDPM sampling:   8%|▊         | 85/1000 [00:00<00:03, 258.31it/s]DDPM sampling:  11%|█         | 111/1000 [00:00<00:03, 256.00it/s]DDPM sampling:  14%|█▎        | 137/1000 [00:00<00:03, 254.66it/s]DDPM sampling:  16%|█▋        | 163/1000 [00:00<00:03, 253.45it/s]DDPM sampling:  19%|█▉        | 189/1000 [00:00<00:03, 252.93it/s]DDPM sampling:  22%|██▏       | 215/1000 [00:00<00:03, 252.28it/s]DDPM sampling:  24%|██▍       | 241/1000 [00:00<00:03, 252.28it/s]DDPM sampling:  27%|██▋       | 267/1000 [00:01<00:02, 252.33it/s]DDPM sampling:  29%|██▉       | 293/1000 [00:01<00:02, 252.18it/s]DDPM sampling:  32%|███▏      | 319/1000 [00:01<00:02, 252.07it/s]DDPM sampling:  34%|███▍      | 345/1000 [00:01<00:02, 252.01it/s]DDPM sampling:  37%|███▋      | 371/1000 [00:01<00:02, 252.06it/s]DDPM sampling:  40%|███▉      | 397/1000 [00:01<00:02, 252.02it/s]DDPM sampling:  42%|████▏     | 423/1000 [00:01<00:02, 251.98it/s]DDPM sampling:  45%|████▍     | 449/1000 [00:01<00:02, 251.95it/s]DDPM sampling:  48%|████▊     | 475/1000 [00:01<00:02, 251.89it/s]DDPM sampling:  50%|█████     | 501/1000 [00:01<00:01, 251.88it/s]DDPM sampling:  53%|█████▎    | 527/1000 [00:02<00:01, 252.01it/s]DDPM sampling:  55%|█████▌    | 553/1000 [00:02<00:01, 251.96it/s]DDPM sampling:  58%|█████▊    | 579/1000 [00:02<00:01, 251.81it/s]DDPM sampling:  60%|██████    | 605/1000 [00:02<00:01, 251.72it/s]DDPM sampling:  63%|██████▎   | 631/1000 [00:02<00:01, 251.73it/s]DDPM sampling:  66%|██████▌   | 657/1000 [00:02<00:01, 251.75it/s]DDPM sampling:  68%|██████▊   | 683/1000 [00:02<00:01, 251.78it/s]DDPM sampling:  71%|███████   | 709/1000 [00:02<00:01, 251.77it/s]DDPM sampling:  74%|███████▎  | 735/1000 [00:02<00:01, 251.69it/s]DDPM sampling:  76%|███████▌  | 761/1000 [00:03<00:00, 251.76it/s]DDPM sampling:  79%|███████▊  | 787/1000 [00:03<00:00, 251.73it/s]DDPM sampling:  81%|████████▏ | 813/1000 [00:03<00:00, 251.68it/s]DDPM sampling:  84%|████████▍ | 839/1000 [00:03<00:00, 251.82it/s]DDPM sampling:  86%|████████▋ | 865/1000 [00:03<00:00, 251.81it/s]DDPM sampling:  89%|████████▉ | 891/1000 [00:03<00:00, 251.76it/s]DDPM sampling:  92%|█████████▏| 917/1000 [00:03<00:00, 251.70it/s]DDPM sampling:  94%|█████████▍| 943/1000 [00:03<00:00, 251.62it/s]DDPM sampling:  97%|█████████▋| 969/1000 [00:03<00:00, 251.54it/s]DDPM sampling: 100%|█████████▉| 995/1000 [00:03<00:00, 251.70it/s]                                                                    Generated in 124.9s, NFE=2000000
+  Computing FID...
+  FID = 16.56
+
+=== Summary ===
+Sampler   Steps    NFE      FID    Time(s)
+--------------------------------------------
+DDIM         10     10    25.77        1.6
+DDIM         20     20    20.46        2.5
+DDIM         50     50    18.59        6.2
+DDIM        100    100    17.86       12.5
+DDIM       1000   1000    51.73      125.4
+DDPM       1000   1000    16.56      124.9
+
+Results saved to: results/
