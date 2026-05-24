@@ -68,7 +68,7 @@ python evaluate.py \
 ## Output Structure
 
 ```
-gen_diff/
+ddpm_ddim/
 ├── checkpoints/
 │   ├── ddpm_epoch10.pt        # checkpoint every 10 epochs
 │   ├── ...
@@ -106,10 +106,3 @@ gen_diff/
 | Training objective | ε-prediction (MSE) |
 | Optimizer | AdamW, lr=2e-4, cosine schedule |
 | DDIM eta | 0.0 (deterministic) |
-
----
-
-## Key Results
-
-See `final_report.md` and `results/metrics.csv` for the full table.
-The main finding: **DDIM at 50 steps achieves comparable FID to DDPM at 1000 steps with ~20× speedup**.
